@@ -6,7 +6,7 @@
 
 - 🌱 I’m currently learning **React.js**
 
-- 👨‍💻 All of my projects are available at [https://mayurbadole.netlify.app/](https://mayurbadole.netlify.app/)
+- 👨‍💻 All of my projects are available at https://mayurbadole.github.io/my-profile/
 
 - 💬 Ask me about **React** , **JavaScript**
 
