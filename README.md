@@ -1,26 +1,32 @@
-<h1 align="center">Hi 👋, I'm Mayur Badole</h1>
-<h3 align="center">A passionate frontend developer .</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<a href="https://mayurbadole.github.io/my-profile/"><img src="banner.svg" alt="Mayur Badole, Frontend Developer in Pune" width="100%"></a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mayurbadole&label=Profile%20views&color=0e75b6&style=flat" alt="mayurbadole" /> </p>
+I build web applications with React, TypeScript and Next.js. At **Intangles Lab** I work on dashboards for SIM subscriptions, AIS certification, KYC, fleet health and service reminders.
 
-- 🌱 I’m currently learning **React.js**
+**[Portfolio](https://mayurbadole.github.io/my-profile/)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/mayur-badole)** &nbsp;|&nbsp; **[Email](mailto:mayurbadole01@gmail.com)** &nbsp;|&nbsp; **[LeetCode](https://leetcode.com/u/mayurabadole12/)**
 
-- 👨‍💻 All of my projects are available at https://mayurbadole.github.io/my-profile/
+## Featured: [Reputelix](https://reputelix.com/)
 
-- 💬 Ask me about **React** , **JavaScript**
+Reputation management that brings brand mentions, comments and messages into one inbox, with SLA-tracked tickets, content publishing, CSAT reports and AI reply drafts.
 
-- 📫 How to reach me **mayurbadole01@gmail.com**
+`Next.js` `React` `TypeScript` `PostgreSQL` `Playwright` `Anthropic SDK`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## More projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+| Project | What it does | Built with |
+|---|---|---|
+| **PulseReach** | Campaigns by email, SMS and WhatsApp, with delivery, open and click tracking | Next.js, PostgreSQL, Redis, BullMQ |
+| **Gram Panchayat, Lakhandur** | Marathi and English village council website with an admin panel | Next.js, React, SQLite |
+| **Bar Dashboard** | Offline desktop app for sales, ordering and inventory | Electron, SQLite, Playwright |
+| **Site Factory** | Finds businesses without a website and generates one for each | Node.js, Express, Astro, Docker |
+| **[Entertainment Hub](https://github.com/MayurBadole/entertainment-hub)** | Progressive web app built with React | React, Material UI |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mayurbadole&show_icons=true&locale=en&layout=compact" alt="mayurbadole" /></p>
+Websites for local businesses: [Bullet Raja Bikes](https://bulletraja-pink.vercel.app), [Technofit](https://technofit-hazel.vercel.app), [Zarah Bakes](https://zarah-bakes.vercel.app) and [more on my portfolio](https://mayurbadole.github.io/my-profile/#websites).
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mayurbadole&show_icons=true&locale=en" alt="mayurbadole" /></p>
+## Skills
 
-<!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mayurbadole&" alt="mayurbadole" /></p> -->
+| Area | Tools |
+|---|---|
+| **Frontend** | React.js, TypeScript, JavaScript, Next.js, Redux Toolkit, HTML5, CSS3 |
+| **Interface** | Material UI, Tailwind CSS, Framer Motion, React Three Fiber |
+| **Backend and data** | Node.js, Express, PostgreSQL, Prisma, SQLite, Redis |
+| **Tooling** | Git, Playwright, Docker, GitHub Actions |
