@@ -4,7 +4,7 @@ I build web applications with React, TypeScript and Next.js. At **Intangles Lab*
 
 **[Portfolio](https://mayurbadole.github.io/my-profile/)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/mayur-badole)** &nbsp;|&nbsp; **[Email](mailto:mayurbadole01@gmail.com)** &nbsp;|&nbsp; **[LeetCode](https://leetcode.com/u/mayurabadole12/)**
 
-## Featured: [Reputelix](https://reputelix.com/)
+## Featured: Social Media Monitor
 
 Reputation management that brings brand mentions, comments and messages into one inbox, with SLA-tracked tickets, content publishing, CSAT reports and AI reply drafts.
 
